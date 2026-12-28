@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://btejnagk64vam"]
 
+[ext_resource type="Script" uid="uid://ebf0ypufrl1o" path="res://FantasyRPG/Scéna/player.gd" id="1_mequ7"]
+
 [node name="Player" type="CharacterBody2D" unique_id=1445956931]
+script = ExtResource("1_mequ7")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=815894907]
 polygon = PackedVector2Array(-515, 23, -520, 192, -359, 184, -365, 17)
